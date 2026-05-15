@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(git commit *)",
+      "Bash(git config *)",
+      "Bash(gh api *)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(gh auth *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(git -C \"D:\\\\Software\\\\Code\\\\写真\\\\ai-portrait-studio\" add start_local.bat)",
+      "Bash(git -C 'D:\\\\Software\\\\Code\\\\写真\\\\ai-portrait-studio' commit -m ' *)",
+      "Bash(git -C \"D:\\\\Software\\\\Code\\\\写真\\\\ai-portrait-studio\" push origin master)"
+    ]
+  }
+}
